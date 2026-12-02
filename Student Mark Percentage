@@ -1,0 +1,6 @@
+obtained = int(input())
+total = int(input())
+
+percentage = (obtained / total) * 100
+
+print(f"{percentage:.2f}")
